@@ -1,0 +1,26 @@
+## Storage
+A Dank Pack is an item that can hold vast amounts of 1 to 9 item type in a single slot.
+
+| Tier  | Slots | Volume per slot |
+| ------------- | ------------- | ----|
+| 1 | 1 | 256 |
+| 2 | 2 | 1024 |
+| 3 | 3 | 2048 |
+| 4 | 4 | 4096 |
+| 5 | 5 | 8192 |
+| 6 | 6 | 16384 |
+| 7 | 7 | 65536 |
+| 8 | 8 | 524288 |
+| 9 | 9 | 2147483547 |
+
+## GUI
+Right clicking the Dank will display a GUI allowing you to assign, withdraw, input or drop items. See [GUI](https://github.com/Sefiraat/DankTech/wiki/Dank-GUI) for more information.
+
+## Voiding
+Any items you pickup that match an assigned slot that would go over the slot limit are voided
+
+## Block placing
+You can place blocks stored in your dank without having to pull them out! See Building for more information
+
+## Unloading
+You can unload items out of the dank pack automatically if required drawing them into a mass storage system. See unloading for more information
