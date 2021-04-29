@@ -22,4 +22,4 @@ The plugin currently features:
 
 
 ## Credits
-A big shout out to the owners of mct.tantrum.org who let me test on their server even once it was clear I barely knew what I was doing! <3
+A big shout out to the owners of [mct.tantrum.org](https://mct.enjin.com/) who let me test on their server even once it was clear I barely knew what I was doing! <3
