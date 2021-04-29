@@ -17,3 +17,4 @@ The plugin currently features:
 * [What is a dank?](https://github.com/Sefiraat/DankTech/wiki/What-does-a-dank-do%3F)
 * [Crafting your first dank](https://github.com/Sefiraat/DankTech/wiki/Crafting-Dank-Packs)
 * [How to use the Dank GUI](https://github.com/Sefiraat/DankTech/wiki/Dank-GUI)
+* [Build using your Dank](https://github.com/Sefiraat/DankTech/wiki/Building)
