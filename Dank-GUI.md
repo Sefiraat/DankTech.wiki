@@ -12,8 +12,8 @@ The Input row (B) is used to register an item to the slot. If the slot is unassi
 The Action row (C) is used to add/remove items from the dank. The following options are available:
 | Action            | Description    |
 | ----------------- | -------------- |
-| Left Click        | Withdraws a single item |
-| Right Click       | Withdraws a stack (64, 16 or 1) |
+| Left Click        | Withdraws a single item. If this is the last item, the slot will reset to unassigned |
+| Right Click       | Withdraws a stack (64, 16 or 1). This will not remove the very last item in the slot. |
 | Shift Left Click  | Pulls all matching items form your inventory into the dank |
-| Shift Right Click | Pulls as many items as possible from the dank to fill your inventory |
-| Drop (Q)          | Drop a stack into the world in front of you  |
+| Shift Right Click | Pulls as many items as possible from the dank to fill your inventory. This will not remove the very last item in the slot. |
+| Drop (Q)          | Drop a stack into the world in front of you. This will not remove the very last item in the slot.  |
