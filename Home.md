@@ -14,3 +14,4 @@ The plugin currently features:
 * Using blocks inside dank to build
 
 ## Pages
+[Crafting your first dank](https://github.com/Sefiraat/DankTech/wiki/Crafting-Dank-Packs)
