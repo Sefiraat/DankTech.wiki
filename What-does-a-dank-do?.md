@@ -20,7 +20,7 @@ Right clicking the Dank will display a GUI allowing you to assign, withdraw, inp
 Any items you pickup that match an assigned slot that would go over the slot limit are voided
 
 ## Block placing
-You can place blocks stored in your dank without having to pull them out! See Building for more information
+You can place blocks stored in your dank without having to pull them out! See [Building](https://github.com/Sefiraat/DankTech/wiki/Building) for more information
 
 ## Unloading
 You can unload items out of the dank pack automatically if required drawing them into a mass storage system. See unloading for more information
