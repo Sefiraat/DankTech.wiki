@@ -1,4 +1,3 @@
-# Crafting Dank Packs
 Crafting a Dank Pack is very simple. Every Dank Pack needs two things in order to be crafted.
 
 ## Dank Cells
