@@ -11,7 +11,6 @@ The plugin currently features:
 * Input of all matching items in inventory
 * Dropping stacks into the world directly from the pack 
 * Hopping items out of the Dank by placing it into a hopper
+* Using blocks inside dank to build
 
-## Planned
-The planned features for DankTech are:
- *  Block cycling/selection and Placement
+## Pages
