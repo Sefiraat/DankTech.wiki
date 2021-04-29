@@ -19,3 +19,7 @@ The plugin currently features:
 * [How to use the Dank GUI](https://github.com/Sefiraat/DankTech/wiki/Dank-GUI)
 * [Build using your Dank](https://github.com/Sefiraat/DankTech/wiki/Building)
 * [Making an unloader](https://github.com/Sefiraat/DankTech/wiki/Unloading)
+
+
+## Credits
+A big shout out to the owners of mct.tantrum.org who let me test on their server even once it was clear I barely knew what I was doing! <3
