@@ -1,4 +1,4 @@
-<img src="https://github.com/Sefiraat/DankTech/blob/master/images/wiki/logo_large.png" height="320">
+<img src="https://github.com/Sefiraat/DankTech/blob/master/images/wiki/logo_large.png">
 
 DankTech is an attempt to recreate the [Dank Storage](https://www.curseforge.com/minecraft/mc-mods/dank-storage) mod (and \dank\null\ etc.) from a plugin.
 
