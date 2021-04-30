@@ -1,5 +1,5 @@
 ## Storage
-A Dank Pack is an item that can hold vast amounts of 1 to 9 item type in a single slot.
+A Dank Pack is an item that can hold vast amounts of items taking up only a single slot in your inventory. Think of it like a shulker with 1-9 slots. Each of these slots can hold multiple stacks of items as per the below:
 
 | Tier  | Slots | Volume per slot |
 | ------------- | ------------- | ----|
