@@ -14,7 +14,7 @@ Every Dank Pack needs to be constructed with Dank Cells. Danks cells, like Dank 
 
 ## Dank Packs
 
-A dank pack is made up of a Core surrounded by Dank Cells. The core of a Tier 1 pack is a **Dragon Egg** while further tiers are made from a pack of a previous tier.
+A dank pack is made up of a Core surrounded by Dank Cells. The core of a Tier 1 pack is a **Nather Star** while further tiers are made from a pack of a previous tier.
 
 | Tier  | Recipe | Tier  | Recipe |
 | ------------- | ------------- | ------------- | ------------- |
