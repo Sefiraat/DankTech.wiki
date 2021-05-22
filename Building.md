@@ -9,8 +9,4 @@ To build using the selected slots, just Shift + Right click while targeting a bl
 
 You cannot build underwater yet (work in progress!)
 
-The currently supported protection plugins are
-| Supported Plugins |
-| ----------------- |
-| GriefPrevention   |
-| WorldGuard        |
+Placing blocks respects some protection plugins, for more information check out [supported plugins](https://github.com/Sefiraat/DankTech/wiki/Supported-Plugins)
