@@ -6,7 +6,7 @@ Every Dank Pack needs to be constructed with Dank Cells. Danks cells, like Dank 
 
 | Tier  | Recipe | Tier  | Recipe |
 | ------------- | ------------- | ------------- | ------------- |
-| **Tier 1**| <img src="https://github.com/Sefiraat/DankTech/blob/master/images/wiki/wiki_crafting_cell1.png" width="290" height="160">  | **Tier 2**| <img src="https://github.com/Sefiraat/DankTech/blob/master/images/wiki/wiki_crafting_cell2.png" width="300" height="160">  |
+| **Tier 1**| <img src="https://github.com/Sefiraat/DankTech/blob/master/images/wiki/wiki_crafting_cell1.png" width="270" height="160">  | **Tier 2**| <img src="https://github.com/Sefiraat/DankTech/blob/master/images/wiki/wiki_crafting_cell2.png" width="300" height="160">  |
 | **Tier 3**| <img src="https://github.com/Sefiraat/DankTech/blob/master/images/wiki/wiki_crafting_cell3.png" width="350" height="160">  | **Tier 4**| <img src="https://github.com/Sefiraat/DankTech/blob/master/images/wiki/wiki_crafting_cell4.png" width="350" height="160">  |
 | **Tier 5**| <img src="https://github.com/Sefiraat/DankTech/blob/master/images/wiki/wiki_crafting_cell5.png" width="350" height="160">  | **Tier 6**| <img src="https://github.com/Sefiraat/DankTech/blob/master/images/wiki/wiki_crafting_cell6.png" width="350" height="160">  |
 | **Tier 7**| <img src="https://github.com/Sefiraat/DankTech/blob/master/images/wiki/wiki_crafting_cell7.png" width="350" height="160">  | **Tier 8**| <img src="https://github.com/Sefiraat/DankTech/blob/master/images/wiki/wiki_crafting_cell8.png" width="350" height="160">  |
